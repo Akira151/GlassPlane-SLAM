@@ -29,7 +29,7 @@ bash build.sh
 # 3. Datasets
 
 - Glass dataset: Coming soon.
-- Preprocessing code: Coming soon.
+- Preprocessing code: Please refer to [Glass_Depth_Estimation](https://github.com/Akira151/Glass_Depth_Estimation)
 
 # 4. Data preparation
 

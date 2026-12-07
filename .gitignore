@@ -99,16 +99,13 @@ cmake_install.cmake
 __pycache__/
 *.swp
 
-witch*
-tum*.sh
-*.txt
-.codex
-*.pdf
-*.gif
+# Local files in the repository root.
+/witch*
+/tum*.sh
+/*.txt
+/.codex
+/*.pdf
+/*.gif
 
-# Keep build files and third-party license notices.
-!CMakeLists.txt
-!LICENSE.txt
-!license-bsd.txt
-!Thirdparty/DBoW2/README.txt
-!Thirdparty/g2o/README.txt
+# Keep the top-level build file.
+!/CMakeLists.txt
